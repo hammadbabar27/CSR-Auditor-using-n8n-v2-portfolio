@@ -1,0 +1,15 @@
+# Public showcase: never accidentally add source or sensitive data
+*.js
+*.json
+*.zip
+.env*
+*.key
+*.pem
+*.sqlite
+*.db
+*_real.pdf
+private/
+source/
+n8n/
+exports/
+reports/
